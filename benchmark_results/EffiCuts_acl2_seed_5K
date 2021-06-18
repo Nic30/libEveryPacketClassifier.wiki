@@ -1,0 +1,11 @@
+{
+   "Classifier": "EffiCuts",
+   "ConstructionTime(ms)": "130",
+   "ClassificationTime(s)": "20.093576",
+   "Size(bytes)": "16150",
+   "MemoryAccess": "0",
+   "Tables": "0",
+   "TableSizes": "",
+   "TableQueries": "",
+   "AvgQueries": "0.000000"
+}

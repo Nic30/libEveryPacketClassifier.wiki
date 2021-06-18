@@ -1,0 +1,11 @@
+{
+   "Classifier": "PriorityTupleSpaceSearch",
+   "ConstructionTime(ms)": "2845.774697",
+   "ClassificationTime(s)": "0.374101",
+   "Size(bytes)": "39048636",
+   "MemoryAccess": "2",
+   "Tables": "1",
+   "TableSizes": "1000000",
+   "TableQueries": "1000000",
+   "AvgQueries": "1.000000"
+}

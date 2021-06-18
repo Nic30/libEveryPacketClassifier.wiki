@@ -1,0 +1,11 @@
+{
+   "Classifier": "HyperSplit",
+   "ConstructionTime(ms)": "2",
+   "ClassificationTime(s)": "0.668103",
+   "Size(bytes)": "2771",
+   "MemoryAccess": "0",
+   "Tables": "1",
+   "TableSizes": "100",
+   "TableQueries": "0",
+   "AvgQueries": "0.000000"
+}

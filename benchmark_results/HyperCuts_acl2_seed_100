@@ -1,0 +1,11 @@
+{
+   "Classifier": "HyperCuts",
+   "ConstructionTime(ms)": "12.461466",
+   "ClassificationTime(s)": "0.592332",
+   "Size(bytes)": "0",
+   "MemoryAccess": "0",
+   "Tables": "7",
+   "TableSizes": "95-95-95-95-95-95-95",
+   "TableQueries": "0-0-0-0-0-0-0",
+   "AvgQueries": "0.000000"
+}

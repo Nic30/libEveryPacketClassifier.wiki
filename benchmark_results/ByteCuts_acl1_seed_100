@@ -1,0 +1,11 @@
+{
+   "Classifier": "ByteCuts",
+   "ConstructionTime(ms)": "7.330260",
+   "ClassificationTime(s)": "0.229141",
+   "Size(bytes)": "3170",
+   "MemoryAccess": "0",
+   "Tables": "3",
+   "TableSizes": "85-5-2",
+   "TableQueries": "0-0-0",
+   "AvgQueries": "0.000000"
+}

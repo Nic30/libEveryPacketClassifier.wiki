@@ -1,0 +1,11 @@
+{
+   "Classifier": "TupleSpaceSearch",
+   "ConstructionTime(ms)": "0.367526",
+   "ClassificationTime(s)": "1.518572",
+   "Size(bytes)": "1976",
+   "MemoryAccess": "24",
+   "Tables": "12",
+   "TableSizes": "0-0-0-0-0-0-0-0-0-0-0-0",
+   "TableQueries": "0-0-0-0-0-0-0-0-0-0-0-1000000",
+   "AvgQueries": "12.000000"
+}
