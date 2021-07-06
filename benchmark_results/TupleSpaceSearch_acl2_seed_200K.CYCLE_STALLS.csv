@@ -1,0 +1,60 @@
+STRUCT,Info,3
+CPU name:,Intel(R) Core(TM) i7-8850H CPU @ 2.60GHz,
+CPU type:,Intel Coffeelake processor,
+CPU clock:,2.591813443 GHz,
+TABLE,Region classifier_construction,Group 1 Raw,CYCLE_STALLS,7
+Region Info,Core 1,
+RDTSC Runtime [s],0.001643,
+call count,1,
+Event,Counter,Core 1
+INSTR_RETIRED_ANY,FIXC0,0
+CPU_CLK_UNHALTED_CORE,FIXC1,0
+CPU_CLK_UNHALTED_REF,FIXC2,0
+CYCLE_ACTIVITY_STALLS_L2_PENDING,PMC0,0
+CYCLE_ACTIVITY_STALLS_LDM_PENDING,PMC1,0
+CYCLE_ACTIVITY_STALLS_L1D_PENDING,PMC2,0
+CYCLE_ACTIVITY_STALLS_TOTAL,PMC3,1161357
+TABLE,Region classifier_construction,Group 1 Metric,CYCLE_STALLS,12
+Metric,Core 1,
+Runtime (RDTSC) [s],0.0016,
+Runtime unhalted [s],0,
+Clock [MHz],-,
+CPI,-,
+Total execution stalls,1161357,
+Stalls caused by L1D misses [%],0,
+Stalls caused by L2 misses [%],0,
+Stalls caused by memory loads [%],0,
+Execution stall rate [%],inf,
+Stalls caused by L1D misses rate [%],-,
+Stalls caused by L2 misses rate [%],-,
+Stalls caused by memory loads rate [%],-,
+STRUCT,Info,3
+CPU name:,Intel(R) Core(TM) i7-8850H CPU @ 2.60GHz,
+CPU type:,Intel Coffeelake processor,
+CPU clock:,2.591813443 GHz,
+TABLE,Region classification,Group 1 Raw,CYCLE_STALLS,7
+Region Info,Core 1,
+RDTSC Runtime [s],5.996545,
+call count,1,
+Event,Counter,Core 1
+INSTR_RETIRED_ANY,FIXC0,4048398000
+CPU_CLK_UNHALTED_CORE,FIXC1,2271428000
+CPU_CLK_UNHALTED_REF,FIXC2,1422125000
+CYCLE_ACTIVITY_STALLS_L2_PENDING,PMC0,184910300
+CYCLE_ACTIVITY_STALLS_LDM_PENDING,PMC1,515434200
+CYCLE_ACTIVITY_STALLS_L1D_PENDING,PMC2,395812400
+CYCLE_ACTIVITY_STALLS_TOTAL,PMC3,476951300
+TABLE,Region classification,Group 1 Metric,CYCLE_STALLS,12
+Metric,Core 1,
+Runtime (RDTSC) [s],5.9965,
+Runtime unhalted [s],0.8764,
+Clock [MHz],4139.6626,
+CPI,0.5611,
+Total execution stalls,476951300,
+Stalls caused by L1D misses [%],82.9880,
+Stalls caused by L2 misses [%],38.7692,
+Stalls caused by memory loads [%],108.0685,
+Execution stall rate [%],20.9979,
+Stalls caused by L1D misses rate [%],17.4257,
+Stalls caused by L2 misses rate [%],8.1407,
+Stalls caused by memory loads rate [%],22.6921,

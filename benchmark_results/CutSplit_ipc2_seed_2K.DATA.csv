@@ -1,0 +1,42 @@
+STRUCT,Info,3
+CPU name:,Intel(R) Core(TM) i7-8850H CPU @ 2.60GHz,
+CPU type:,Intel Coffeelake processor,
+CPU clock:,2.591984701 GHz,
+TABLE,Region classifier_construction,Group 1 Raw,DATA,5
+Region Info,Core 1,
+RDTSC Runtime [s],0.000272,
+call count,1,
+Event,Counter,Core 1
+INSTR_RETIRED_ANY,FIXC0,1895868
+CPU_CLK_UNHALTED_CORE,FIXC1,1113673
+CPU_CLK_UNHALTED_REF,FIXC2,689256
+MEM_INST_RETIRED_ALL_LOADS,PMC0,796338
+MEM_INST_RETIRED_ALL_STORES,PMC1,246591
+TABLE,Region classifier_construction,Group 1 Metric,DATA,5
+Metric,Core 1,
+Runtime (RDTSC) [s],0.0003,
+Runtime unhalted [s],0.0004,
+Clock [MHz],4188.0279,
+CPI,0.5874,
+Load to store ratio,3.2294,
+STRUCT,Info,3
+CPU name:,Intel(R) Core(TM) i7-8850H CPU @ 2.60GHz,
+CPU type:,Intel Coffeelake processor,
+CPU clock:,2.591984701 GHz,
+TABLE,Region classification,Group 1 Raw,DATA,5
+Region Info,Core 1,
+RDTSC Runtime [s],0.041258,
+call count,1,
+Event,Counter,Core 1
+INSTR_RETIRED_ANY,FIXC0,416636900
+CPU_CLK_UNHALTED_CORE,FIXC1,163618100
+CPU_CLK_UNHALTED_REF,FIXC2,103607300
+MEM_INST_RETIRED_ALL_LOADS,PMC0,171125600
+MEM_INST_RETIRED_ALL_STORES,PMC1,75086420
+TABLE,Region classification,Group 1 Metric,DATA,5
+Metric,Core 1,
+Runtime (RDTSC) [s],0.0413,
+Runtime unhalted [s],0.0631,
+Clock [MHz],4093.2986,
+CPI,0.3927,
+Load to store ratio,2.2790,

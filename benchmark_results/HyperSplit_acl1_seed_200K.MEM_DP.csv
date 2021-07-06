@@ -1,0 +1,80 @@
+STRUCT,Info,3
+CPU name:,Intel(R) Core(TM) i7-8850H CPU @ 2.60GHz,
+CPU type:,Intel Coffeelake processor,
+CPU clock:,2.591975756 GHz,
+TABLE,Region classifier_construction,Group 1 Raw,MEM_DP,10
+Region Info,Core 1,
+RDTSC Runtime [s],0.048262,
+call count,1,
+Event,Counter,Core 1
+INSTR_RETIRED_ANY,FIXC0,365833800
+CPU_CLK_UNHALTED_CORE,FIXC1,173034400
+CPU_CLK_UNHALTED_REF,FIXC2,107045800
+PWR_PKG_ENERGY,PWR0,1.4506
+PWR_DRAM_ENERGY,PWR3,0.0812
+FP_ARITH_INST_RETIRED_128B_PACKED_DOUBLE,PMC0,0
+FP_ARITH_INST_RETIRED_SCALAR_DOUBLE,PMC1,782
+FP_ARITH_INST_RETIRED_256B_PACKED_DOUBLE,PMC2,0
+DRAM_READS,MBOX0C1,1744097
+DRAM_WRITES,MBOX0C2,1132013
+TABLE,Region classifier_construction,Group 1 Metric,MEM_DP,19
+Metric,Core 1,
+Runtime (RDTSC) [s],0.0483,
+Runtime unhalted [s],0.0668,
+Clock [MHz],4189.8045,
+CPI,0.4730,
+Energy [J],1.4506,
+Power [W],30.0562,
+Energy DRAM [J],0.0812,
+Power DRAM [W],1.6820,
+DP [MFLOP/s],0.0162,
+AVX DP [MFLOP/s],0,
+Packed [MUOPS/s],0,
+Scalar [MUOPS/s],0.0162,
+Memory load bandwidth [MBytes/s],2312.8586,
+Memory load data volume [GBytes],0.1116,
+Memory evict bandwidth [MBytes/s],1501.1699,
+Memory evict data volume [GBytes],0.0724,
+Memory bandwidth [MBytes/s],3814.0285,
+Memory data volume [GBytes],0.1841,
+Operational intensity,4.248360e-06,
+STRUCT,Info,3
+CPU name:,Intel(R) Core(TM) i7-8850H CPU @ 2.60GHz,
+CPU type:,Intel Coffeelake processor,
+CPU clock:,2.591975756 GHz,
+TABLE,Region classification,Group 1 Raw,MEM_DP,10
+Region Info,Core 1,
+RDTSC Runtime [s],4.217325,
+call count,1,
+Event,Counter,Core 1
+INSTR_RETIRED_ANY,FIXC0,1.844674e+19
+CPU_CLK_UNHALTED_CORE,FIXC1,1.844674e+19
+CPU_CLK_UNHALTED_REF,FIXC2,1.844674e+19
+PWR_PKG_ENERGY,PWR0,146.0987
+PWR_DRAM_ENERGY,PWR3,6.7878
+FP_ARITH_INST_RETIRED_128B_PACKED_DOUBLE,PMC0,0
+FP_ARITH_INST_RETIRED_SCALAR_DOUBLE,PMC1,1.844674e+19
+FP_ARITH_INST_RETIRED_256B_PACKED_DOUBLE,PMC2,1.844674e+19
+DRAM_READS,MBOX0C1,121029100
+DRAM_WRITES,MBOX0C2,76046520
+TABLE,Region classification,Group 1 Metric,MEM_DP,19
+Metric,Core 1,
+Runtime (RDTSC) [s],4.2173,
+Runtime unhalted [s],7.116864e+09,
+Clock [MHz],2591.9758,
+CPI,1,
+Energy [J],146.0987,
+Power [W],34.6425,
+Energy DRAM [J],6.7878,
+Power DRAM [W],1.6095,
+DP [MFLOP/s],2.187019e+13,
+AVX DP [MFLOP/s],1.749615e+13,
+Packed [MUOPS/s],4.374038e+12,
+Scalar [MUOPS/s],4.374038e+12,
+Memory load bandwidth [MBytes/s],1836.6767,
+Memory load data volume [GBytes],7.7459,
+Memory evict bandwidth [MBytes/s],1154.0437,
+Memory evict data volume [GBytes],4.8670,
+Memory bandwidth [MBytes/s],2990.7203,
+Memory data volume [GBytes],12.6128,
+Operational intensity,7.312683e+09,

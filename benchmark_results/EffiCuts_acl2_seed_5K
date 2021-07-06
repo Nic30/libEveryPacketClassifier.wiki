@@ -1,7 +1,7 @@
 {
    "Classifier": "EffiCuts",
-   "ConstructionTime(ms)": "130",
-   "ClassificationTime(s)": "20.093576",
+   "ConstructionTime(ms)": "67",
+   "ClassificationTime(s)": "53.661404",
    "Size(bytes)": "16150",
    "MemoryAccess": "0",
    "Tables": "0",

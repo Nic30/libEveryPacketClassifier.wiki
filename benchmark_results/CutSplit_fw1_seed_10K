@@ -1,7 +1,7 @@
 {
    "Classifier": "CutSplit",
-   "ConstructionTime(ms)": "11",
-   "ClassificationTime(s)": "0.171162",
+   "ConstructionTime(ms)": "51",
+   "ClassificationTime(s)": "0.309524",
    "Size(bytes)": "4492",
    "MemoryAccess": "0",
    "Tables": "0",

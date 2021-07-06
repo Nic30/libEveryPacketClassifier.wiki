@@ -1,7 +1,7 @@
 {
    "Classifier": "pcv",
-   "ConstructionTime(ms)": "70",
-   "ClassificationTime(s)": "3.276837",
+   "ConstructionTime(ms)": "2",
+   "ClassificationTime(s)": "0.164685",
    "Size(bytes)": "0",
    "MemoryAccess": "0",
    "Tables": "22",

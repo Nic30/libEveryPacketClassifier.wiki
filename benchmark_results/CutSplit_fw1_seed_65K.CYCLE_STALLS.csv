@@ -1,0 +1,60 @@
+STRUCT,Info,3
+CPU name:,Intel(R) Core(TM) i7-8850H CPU @ 2.60GHz,
+CPU type:,Intel Coffeelake processor,
+CPU clock:,2.591995936 GHz,
+TABLE,Region classifier_construction,Group 1 Raw,CYCLE_STALLS,7
+Region Info,Core 1,
+RDTSC Runtime [s],0.192898,
+call count,1,
+Event,Counter,Core 1
+INSTR_RETIRED_ANY,FIXC0,257133000
+CPU_CLK_UNHALTED_CORE,FIXC1,132136600
+CPU_CLK_UNHALTED_REF,FIXC2,81760970
+CYCLE_ACTIVITY_STALLS_L2_PENDING,PMC0,859868
+CYCLE_ACTIVITY_STALLS_LDM_PENDING,PMC1,13396390
+CYCLE_ACTIVITY_STALLS_L1D_PENDING,PMC2,1145480
+CYCLE_ACTIVITY_STALLS_TOTAL,PMC3,20191820
+TABLE,Region classifier_construction,Group 1 Metric,CYCLE_STALLS,12
+Metric,Core 1,
+Runtime (RDTSC) [s],0.1929,
+Runtime unhalted [s],0.0510,
+Clock [MHz],4189.0101,
+CPI,0.5139,
+Total execution stalls,20191820,
+Stalls caused by L1D misses [%],5.6730,
+Stalls caused by L2 misses [%],4.2585,
+Stalls caused by memory loads [%],66.3456,
+Execution stall rate [%],15.2810,
+Stalls caused by L1D misses rate [%],0.8669,
+Stalls caused by L2 misses rate [%],0.6507,
+Stalls caused by memory loads rate [%],10.1383,
+STRUCT,Info,3
+CPU name:,Intel(R) Core(TM) i7-8850H CPU @ 2.60GHz,
+CPU type:,Intel Coffeelake processor,
+CPU clock:,2.591995936 GHz,
+TABLE,Region classification,Group 1 Raw,CYCLE_STALLS,7
+Region Info,Core 1,
+RDTSC Runtime [s],0.357081,
+call count,1,
+Event,Counter,Core 1
+INSTR_RETIRED_ANY,FIXC0,0
+CPU_CLK_UNHALTED_CORE,FIXC1,0
+CPU_CLK_UNHALTED_REF,FIXC2,0
+CYCLE_ACTIVITY_STALLS_L2_PENDING,PMC0,0
+CYCLE_ACTIVITY_STALLS_LDM_PENDING,PMC1,0
+CYCLE_ACTIVITY_STALLS_L1D_PENDING,PMC2,0
+CYCLE_ACTIVITY_STALLS_TOTAL,PMC3,0
+TABLE,Region classification,Group 1 Metric,CYCLE_STALLS,12
+Metric,Core 1,
+Runtime (RDTSC) [s],0.3571,
+Runtime unhalted [s],0,
+Clock [MHz],-,
+CPI,-,
+Total execution stalls,0,
+Stalls caused by L1D misses [%],-,
+Stalls caused by L2 misses [%],-,
+Stalls caused by memory loads [%],-,
+Execution stall rate [%],-,
+Stalls caused by L1D misses rate [%],-,
+Stalls caused by L2 misses rate [%],-,
+Stalls caused by memory loads rate [%],-,

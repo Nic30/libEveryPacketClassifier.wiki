@@ -1,0 +1,60 @@
+STRUCT,Info,3
+CPU name:,Intel(R) Core(TM) i7-8850H CPU @ 2.60GHz,
+CPU type:,Intel Coffeelake processor,
+CPU clock:,2.59199568 GHz,
+TABLE,Region classifier_construction,Group 1 Raw,CYCLE_STALLS,7
+Region Info,Core 1,
+RDTSC Runtime [s],0.001022,
+call count,1,
+Event,Counter,Core 1
+INSTR_RETIRED_ANY,FIXC0,0
+CPU_CLK_UNHALTED_CORE,FIXC1,0
+CPU_CLK_UNHALTED_REF,FIXC2,0
+CYCLE_ACTIVITY_STALLS_L2_PENDING,PMC0,0
+CYCLE_ACTIVITY_STALLS_LDM_PENDING,PMC1,0
+CYCLE_ACTIVITY_STALLS_L1D_PENDING,PMC2,0
+CYCLE_ACTIVITY_STALLS_TOTAL,PMC3,0
+TABLE,Region classifier_construction,Group 1 Metric,CYCLE_STALLS,12
+Metric,Core 1,
+Runtime (RDTSC) [s],0.0010,
+Runtime unhalted [s],0,
+Clock [MHz],-,
+CPI,-,
+Total execution stalls,0,
+Stalls caused by L1D misses [%],-,
+Stalls caused by L2 misses [%],-,
+Stalls caused by memory loads [%],-,
+Execution stall rate [%],-,
+Stalls caused by L1D misses rate [%],-,
+Stalls caused by L2 misses rate [%],-,
+Stalls caused by memory loads rate [%],-,
+STRUCT,Info,3
+CPU name:,Intel(R) Core(TM) i7-8850H CPU @ 2.60GHz,
+CPU type:,Intel Coffeelake processor,
+CPU clock:,2.59199568 GHz,
+TABLE,Region classification,Group 1 Raw,CYCLE_STALLS,7
+Region Info,Core 1,
+RDTSC Runtime [s],5.632084,
+call count,1,
+Event,Counter,Core 1
+INSTR_RETIRED_ANY,FIXC0,1848758000
+CPU_CLK_UNHALTED_CORE,FIXC1,774069400
+CPU_CLK_UNHALTED_REF,FIXC2,479013300
+CYCLE_ACTIVITY_STALLS_L2_PENDING,PMC0,0
+CYCLE_ACTIVITY_STALLS_LDM_PENDING,PMC1,64
+CYCLE_ACTIVITY_STALLS_L1D_PENDING,PMC2,0
+CYCLE_ACTIVITY_STALLS_TOTAL,PMC3,54324400
+TABLE,Region classification,Group 1 Metric,CYCLE_STALLS,12
+Metric,Core 1,
+Runtime (RDTSC) [s],5.6321,
+Runtime unhalted [s],0.2986,
+Clock [MHz],4188.5779,
+CPI,0.4187,
+Total execution stalls,54324400,
+Stalls caused by L1D misses [%],0,
+Stalls caused by L2 misses [%],0,
+Stalls caused by memory loads [%],0.0001,
+Execution stall rate [%],7.0180,
+Stalls caused by L1D misses rate [%],0,
+Stalls caused by L2 misses rate [%],0,
+Stalls caused by memory loads rate [%],8.267993e-06,

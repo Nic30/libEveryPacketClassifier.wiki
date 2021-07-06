@@ -1,8 +1,8 @@
 {
-   "Classifier": "EffiCuts",
-   "ConstructionTime(ms)": "10",
-   "ClassificationTime(s)": "13.946196",
-   "Size(bytes)": "4790",
+   "Classifier": "CutSplit",
+   "ConstructionTime(ms)": "11",
+   "ClassificationTime(s)": "0.093998",
+   "Size(bytes)": "1968",
    "MemoryAccess": "0",
    "Tables": "0",
    "TableSizes": "",

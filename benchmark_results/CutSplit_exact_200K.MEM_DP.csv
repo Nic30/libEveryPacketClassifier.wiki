@@ -1,0 +1,80 @@
+STRUCT,Info,3
+CPU name:,Intel(R) Core(TM) i7-8850H CPU @ 2.60GHz,
+CPU type:,Intel Coffeelake processor,
+CPU clock:,2.59188553 GHz,
+TABLE,Region classifier_construction,Group 1 Raw,MEM_DP,10
+Region Info,Core 1,
+RDTSC Runtime [s],1.227574,
+call count,1,
+Event,Counter,Core 1
+INSTR_RETIRED_ANY,FIXC0,1.844674e+19
+CPU_CLK_UNHALTED_CORE,FIXC1,1.844674e+19
+CPU_CLK_UNHALTED_REF,FIXC2,1.844674e+19
+PWR_PKG_ENERGY,PWR0,37.4879
+PWR_DRAM_ENERGY,PWR3,2.1824
+FP_ARITH_INST_RETIRED_128B_PACKED_DOUBLE,PMC0,439022400
+FP_ARITH_INST_RETIRED_SCALAR_DOUBLE,PMC1,511535000
+FP_ARITH_INST_RETIRED_256B_PACKED_DOUBLE,PMC2,444600900
+DRAM_READS,MBOX0C1,81489880
+DRAM_WRITES,MBOX0C2,7536768
+TABLE,Region classifier_construction,Group 1 Metric,MEM_DP,19
+Metric,Core 1,
+Runtime (RDTSC) [s],1.2276,
+Runtime unhalted [s],7.117112e+09,
+Clock [MHz],2591.8855,
+CPI,1,
+Energy [J],37.4879,
+Power [W],30.5382,
+Energy DRAM [J],2.1824,
+Power DRAM [W],1.7778,
+DP [MFLOP/s],2580.6863,
+AVX DP [MFLOP/s],1448.7140,
+Packed [MUOPS/s],719.8127,
+Scalar [MUOPS/s],416.7040,
+Memory load bandwidth [MBytes/s],4248.5034,
+Memory load data volume [GBytes],5.2154,
+Memory evict bandwidth [MBytes/s],392.9320,
+Memory evict data volume [GBytes],0.4824,
+Memory bandwidth [MBytes/s],4641.4354,
+Memory data volume [GBytes],5.6977,
+Operational intensity,0.5560,
+STRUCT,Info,3
+CPU name:,Intel(R) Core(TM) i7-8850H CPU @ 2.60GHz,
+CPU type:,Intel Coffeelake processor,
+CPU clock:,2.59188553 GHz,
+TABLE,Region classification,Group 1 Raw,MEM_DP,10
+Region Info,Core 1,
+RDTSC Runtime [s],0.194404,
+call count,1,
+Event,Counter,Core 1
+INSTR_RETIRED_ANY,FIXC0,1890607000
+CPU_CLK_UNHALTED_CORE,FIXC1,931720700
+CPU_CLK_UNHALTED_REF,FIXC2,576386300
+PWR_PKG_ENERGY,PWR0,6.7714
+PWR_DRAM_ENERGY,PWR3,0.3863
+FP_ARITH_INST_RETIRED_128B_PACKED_DOUBLE,PMC0,156807600
+FP_ARITH_INST_RETIRED_SCALAR_DOUBLE,PMC1,207471100
+FP_ARITH_INST_RETIRED_256B_PACKED_DOUBLE,PMC2,160312100
+DRAM_READS,MBOX0C1,13650360
+DRAM_WRITES,MBOX0C2,944760
+TABLE,Region classification,Group 1 Metric,MEM_DP,19
+Metric,Core 1,
+Runtime (RDTSC) [s],0.1944,
+Runtime unhalted [s],0.3595,
+Clock [MHz],4189.7481,
+CPI,0.4928,
+Energy [J],6.7714,
+Power [W],34.8318,
+Energy DRAM [J],0.3863,
+Power DRAM [W],1.9871,
+DP [MFLOP/s],5978.9742,
+AVX DP [MFLOP/s],3298.5401,
+Packed [MUOPS/s],1631.2431,
+Scalar [MUOPS/s],1067.2179,
+Memory load bandwidth [MBytes/s],4493.8601,
+Memory load data volume [GBytes],0.8736,
+Memory evict bandwidth [MBytes/s],311.0262,
+Memory evict data volume [GBytes],0.0605,
+Memory bandwidth [MBytes/s],4804.8863,
+Memory data volume [GBytes],0.9341,
+Operational intensity,1.2444,

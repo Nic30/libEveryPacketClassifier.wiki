@@ -1,11 +1,11 @@
 {
    "Classifier": "TupleSpaceSearch",
-   "ConstructionTime(ms)": "6",
-   "ClassificationTime(s)": "11.635094",
-   "Size(bytes)": "66691",
-   "MemoryAccess": "70",
-   "Tables": "35",
-   "TableSizes": "0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0",
-   "TableQueries": "0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-1000000",
-   "AvgQueries": "35.000000"
+   "ConstructionTime(ms)": "14",
+   "ClassificationTime(s)": "5.821969",
+   "Size(bytes)": "52281",
+   "MemoryAccess": "56",
+   "Tables": "28",
+   "TableSizes": "0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0",
+   "TableQueries": "0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-0-1000000",
+   "AvgQueries": "28.000000"
 }

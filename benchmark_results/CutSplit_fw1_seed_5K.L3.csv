@@ -1,0 +1,52 @@
+STRUCT,Info,3
+CPU name:,Intel(R) Core(TM) i7-8850H CPU @ 2.60GHz,
+CPU type:,Intel Coffeelake processor,
+CPU clock:,2.592005087 GHz,
+TABLE,Region classifier_construction,Group 1 Raw,L3,5
+Region Info,Core 1,
+RDTSC Runtime [s],0.006196,
+call count,1,
+Event,Counter,Core 1
+INSTR_RETIRED_ANY,FIXC0,51570130
+CPU_CLK_UNHALTED_CORE,FIXC1,25393470
+CPU_CLK_UNHALTED_REF,FIXC2,15708380
+L2_LINES_IN_ALL,PMC0,16491
+L2_TRANS_L2_WB,PMC1,6835
+TABLE,Region classifier_construction,Group 1 Metric,L3,10
+Metric,Core 1,
+Runtime (RDTSC) [s],0.0062,
+Runtime unhalted [s],0.0098,
+Clock [MHz],4190.1204,
+CPI,0.4924,
+L3 load bandwidth [MBytes/s],170.3355,
+L3 load data volume [GBytes],0.0011,
+L3 evict bandwidth [MBytes/s],70.5987,
+L3 evict data volume [GBytes],0.0004,
+L3 bandwidth [MBytes/s],240.9342,
+L3 data volume [GBytes],0.0015,
+STRUCT,Info,3
+CPU name:,Intel(R) Core(TM) i7-8850H CPU @ 2.60GHz,
+CPU type:,Intel Coffeelake processor,
+CPU clock:,2.592005087 GHz,
+TABLE,Region classification,Group 1 Raw,L3,5
+Region Info,Core 1,
+RDTSC Runtime [s],0.102448,
+call count,1,
+Event,Counter,Core 1
+INSTR_RETIRED_ANY,FIXC0,1006691000
+CPU_CLK_UNHALTED_CORE,FIXC1,380415800
+CPU_CLK_UNHALTED_REF,FIXC2,235370900
+L2_LINES_IN_ALL,PMC0,3440676
+L2_TRANS_L2_WB,PMC1,2925838
+TABLE,Region classification,Group 1 Metric,L3,10
+Metric,Core 1,
+Runtime (RDTSC) [s],0.1024,
+Runtime unhalted [s],0.1468,
+Clock [MHz],4189.3016,
+CPI,0.3779,
+L3 load bandwidth [MBytes/s],2149.4066,
+L3 load data volume [GBytes],0.2202,
+L3 evict bandwidth [MBytes/s],1827.7848,
+L3 evict data volume [GBytes],0.1873,
+L3 bandwidth [MBytes/s],3977.1914,
+L3 data volume [GBytes],0.4075,
