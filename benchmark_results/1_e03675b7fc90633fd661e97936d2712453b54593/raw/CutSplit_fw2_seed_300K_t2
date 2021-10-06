@@ -1,0 +1,11 @@
+{
+   "Classifier": "CutSplit",
+   "ConstructionTime(ms)": "1",
+   "ClassificationTime(s)": "0.567310",
+   "Size(bytes)": "1724",
+   "MemoryAccess": "0",
+   "Tables": "0",
+   "TableSizes": "",
+   "TableQueries": "",
+   "AvgQueries": "0.000000"
+}

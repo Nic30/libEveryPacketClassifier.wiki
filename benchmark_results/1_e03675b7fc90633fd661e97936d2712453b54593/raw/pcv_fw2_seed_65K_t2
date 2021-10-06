@@ -1,0 +1,11 @@
+{
+   "Classifier": "pcv",
+   "ConstructionTime(ms)": "9",
+   "ClassificationTime(s)": "0.170249",
+   "Size(bytes)": "0",
+   "MemoryAccess": "0",
+   "Tables": "13",
+   "TableSizes": "181-81-164-22-64-85-14-23-25-15-9-3-1",
+   "TableQueries": "0-0-0-0-0-0-0-0-0-0-0-0-0",
+   "AvgQueries": "0.000000"
+}

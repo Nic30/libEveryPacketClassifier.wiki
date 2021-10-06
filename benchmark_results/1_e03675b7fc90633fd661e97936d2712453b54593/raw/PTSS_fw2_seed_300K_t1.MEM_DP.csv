@@ -1,0 +1,80 @@
+STRUCT,Info,3
+CPU name:,Intel(R) Core(TM) i7-8850H CPU @ 2.60GHz,
+CPU type:,Intel Coffeelake processor,
+CPU clock:,2.591987875 GHz,
+TABLE,Region classifier_construction,Group 1 Raw,MEM_DP,10
+Region Info,Core 0,
+RDTSC Runtime [s],0.000358,
+call count,1,
+Event,Counter,Core 0
+INSTR_RETIRED_ANY,FIXC0,1116004
+CPU_CLK_UNHALTED_CORE,FIXC1,645621
+CPU_CLK_UNHALTED_REF,FIXC2,644868
+PWR_PKG_ENERGY,PWR0,0.0115
+PWR_DRAM_ENERGY,PWR3,0
+FP_ARITH_INST_RETIRED_128B_PACKED_DOUBLE,PMC0,0
+FP_ARITH_INST_RETIRED_SCALAR_DOUBLE,PMC1,16
+FP_ARITH_INST_RETIRED_256B_PACKED_DOUBLE,PMC2,0
+DRAM_READS,MBOX0C1,4961
+DRAM_WRITES,MBOX0C2,5077
+TABLE,Region classifier_construction,Group 1 Metric,MEM_DP,19
+Metric,Core 0,
+Runtime (RDTSC) [s],0.0004,
+Runtime unhalted [s],0.0002,
+Clock [MHz],2595.0145,
+CPI,0.5785,
+Energy [J],0.0115,
+Power [W],32.0231,
+Energy DRAM [J],0,
+Power DRAM [W],0,
+DP [MFLOP/s],0.0447,
+AVX DP [MFLOP/s],0,
+Packed [MUOPS/s],0,
+Scalar [MUOPS/s],0.0447,
+Memory load bandwidth [MBytes/s],886.0845,
+Memory load data volume [GBytes],0.0003,
+Memory evict bandwidth [MBytes/s],906.8032,
+Memory evict data volume [GBytes],0.0003,
+Memory bandwidth [MBytes/s],1792.8877,
+Memory data volume [GBytes],0.0006,
+Operational intensity,2.490536e-05,
+STRUCT,Info,3
+CPU name:,Intel(R) Core(TM) i7-8850H CPU @ 2.60GHz,
+CPU type:,Intel Coffeelake processor,
+CPU clock:,2.591987875 GHz,
+TABLE,Region classification,Group 1 Raw,MEM_DP,10
+Region Info,Core 0,
+RDTSC Runtime [s],0.285283,
+call count,1,
+Event,Counter,Core 0
+INSTR_RETIRED_ANY,FIXC0,1431699000
+CPU_CLK_UNHALTED_CORE,FIXC1,734619500
+CPU_CLK_UNHALTED_REF,FIXC2,734068500
+PWR_PKG_ENERGY,PWR0,3.0974
+PWR_DRAM_ENERGY,PWR3,0.3413
+FP_ARITH_INST_RETIRED_128B_PACKED_DOUBLE,PMC0,0
+FP_ARITH_INST_RETIRED_SCALAR_DOUBLE,PMC1,18
+FP_ARITH_INST_RETIRED_256B_PACKED_DOUBLE,PMC2,0
+DRAM_READS,MBOX0C1,1185366
+DRAM_WRITES,MBOX0C2,135686
+TABLE,Region classification,Group 1 Metric,MEM_DP,19
+Metric,Core 0,
+Runtime (RDTSC) [s],0.2853,
+Runtime unhalted [s],0.2834,
+Clock [MHz],2593.9335,
+CPI,0.5131,
+Energy [J],3.0974,
+Power [W],10.8571,
+Energy DRAM [J],0.3413,
+Power DRAM [W],1.1964,
+DP [MFLOP/s],0.0001,
+AVX DP [MFLOP/s],0,
+Packed [MUOPS/s],0,
+Scalar [MUOPS/s],0.0001,
+Memory load bandwidth [MBytes/s],265.9237,
+Memory load data volume [GBytes],0.0759,
+Memory evict bandwidth [MBytes/s],30.4396,
+Memory evict data volume [GBytes],0.0087,
+Memory bandwidth [MBytes/s],296.3633,
+Memory data volume [GBytes],0.0845,
+Operational intensity,2.128985e-07,

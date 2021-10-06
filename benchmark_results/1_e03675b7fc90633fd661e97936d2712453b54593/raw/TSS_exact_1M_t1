@@ -1,0 +1,11 @@
+{
+   "Classifier": "TSS",
+   "ConstructionTime(ms)": "873",
+   "ClassificationTime(s)": "0.136919",
+   "Size(bytes)": "20048632",
+   "MemoryAccess": "2",
+   "Tables": "1",
+   "TableSizes": "0",
+   "TableQueries": "1000000",
+   "AvgQueries": "1.000000"
+}

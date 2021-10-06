@@ -1,0 +1,11 @@
+{
+   "Classifier": "TupleMergeOnline",
+   "ConstructionTime(ms)": "568",
+   "ClassificationTime(s)": "0.119911",
+   "Size(bytes)": "9724292",
+   "MemoryAccess": "0",
+   "Tables": "1",
+   "TableSizes": "400000",
+   "TableQueries": "1000000",
+   "AvgQueries": "1.000000"
+}

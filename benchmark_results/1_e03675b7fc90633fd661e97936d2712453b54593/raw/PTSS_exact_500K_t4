@@ -1,0 +1,11 @@
+{
+   "Classifier": "PTSS",
+   "ConstructionTime(ms)": "594",
+   "ClassificationTime(s)": "0.163219",
+   "Size(bytes)": "19524348",
+   "MemoryAccess": "2",
+   "Tables": "1",
+   "TableSizes": "500000",
+   "TableQueries": "1000000",
+   "AvgQueries": "1.000000"
+}

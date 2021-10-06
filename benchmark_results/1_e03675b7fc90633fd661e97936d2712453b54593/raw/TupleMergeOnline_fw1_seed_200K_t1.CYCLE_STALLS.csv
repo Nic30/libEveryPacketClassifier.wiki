@@ -1,0 +1,60 @@
+STRUCT,Info,3
+CPU name:,Intel(R) Core(TM) i7-8850H CPU @ 2.60GHz,
+CPU type:,Intel Coffeelake processor,
+CPU clock:,2.59195251 GHz,
+TABLE,Region classifier_construction,Group 1 Raw,CYCLE_STALLS,7
+Region Info,Core 0,
+RDTSC Runtime [s],3.848090,
+call count,1,
+Event,Counter,Core 0
+INSTR_RETIRED_ANY,FIXC0,16499520000
+CPU_CLK_UNHALTED_CORE,FIXC1,9037646000
+CPU_CLK_UNHALTED_REF,FIXC2,9030858000
+CYCLE_ACTIVITY_STALLS_L2_PENDING,PMC0,331023500
+CYCLE_ACTIVITY_STALLS_LDM_PENDING,PMC1,2451604000
+CYCLE_ACTIVITY_STALLS_L1D_PENDING,PMC2,459113700
+CYCLE_ACTIVITY_STALLS_TOTAL,PMC3,2956762000
+TABLE,Region classifier_construction,Group 1 Metric,CYCLE_STALLS,12
+Metric,Core 0,
+Runtime (RDTSC) [s],3.8481,
+Runtime unhalted [s],3.4868,
+Clock [MHz],2593.9007,
+CPI,0.5478,
+Total execution stalls,2956762000,
+Stalls caused by L1D misses [%],15.5276,
+Stalls caused by L2 misses [%],11.1955,
+Stalls caused by memory loads [%],82.9152,
+Execution stall rate [%],32.7161,
+Stalls caused by L1D misses rate [%],5.0800,
+Stalls caused by L2 misses rate [%],3.6627,
+Stalls caused by memory loads rate [%],27.1266,
+STRUCT,Info,3
+CPU name:,Intel(R) Core(TM) i7-8850H CPU @ 2.60GHz,
+CPU type:,Intel Coffeelake processor,
+CPU clock:,2.59195251 GHz,
+TABLE,Region classification,Group 1 Raw,CYCLE_STALLS,7
+Region Info,Core 0,
+RDTSC Runtime [s],1.850110,
+call count,1,
+Event,Counter,Core 0
+INSTR_RETIRED_ANY,FIXC0,6196633000
+CPU_CLK_UNHALTED_CORE,FIXC1,4787671000
+CPU_CLK_UNHALTED_REF,FIXC2,4784053000
+CYCLE_ACTIVITY_STALLS_L2_PENDING,PMC0,598486100
+CYCLE_ACTIVITY_STALLS_LDM_PENDING,PMC1,1406025000
+CYCLE_ACTIVITY_STALLS_L1D_PENDING,PMC2,1227393000
+CYCLE_ACTIVITY_STALLS_TOTAL,PMC3,1625618000
+TABLE,Region classification,Group 1 Metric,CYCLE_STALLS,12
+Metric,Core 0,
+Runtime (RDTSC) [s],1.8501,
+Runtime unhalted [s],1.8471,
+Clock [MHz],2593.9127,
+CPI,0.7726,
+Total execution stalls,1625618000,
+Stalls caused by L1D misses [%],75.5032,
+Stalls caused by L2 misses [%],36.8159,
+Stalls caused by memory loads [%],86.4917,
+Execution stall rate [%],33.9543,
+Stalls caused by L1D misses rate [%],25.6365,
+Stalls caused by L2 misses rate [%],12.5006,
+Stalls caused by memory loads rate [%],29.3676,
