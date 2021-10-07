@@ -1,6 +1,12 @@
-Welcome to the libEveryPacketClassifier wiki!
+# Welcome to the libEveryPacketClassifier wiki!
 
 * result files from benchmarks are stored in repository of this wiki
+
+## Machine overview
+
+* Dell Precission 5530
+  * Intel(R) Core(TM) i7-8850H CPU @ 2.60GHz (turbo boost off, speed step off) (6-core, 9MB cache) 
+  * 2x 64b 16GB DDR4 2667 MT/s CL19 SO-DIMM HMA82GS6JJR8N-VK
 
 This wiki is currently used as a storage for results.
 
